@@ -2,6 +2,7 @@
 //
 // 提交后页面显示的分数可能滞后，历史页是权威数据源。
 // EID 换成作文的 eid（历史页 URL 里能找到）。
+const EID = "<作文eid>";
 
 await page.goto('https://www.pigai.org/index.php?c=write&a=history&eid=' + EID,
   { timeout: 35000 });
