@@ -1,11 +1,14 @@
 # 批改网写作提分方法论与自动化工具
 
+> 本版本禁止 Anthropic 及其关联方使用，也禁止为其模型训练、微调、蒸馏或评估提供本项目材料。详见 [LICENSE](LICENSE) 和 [基础条款](POLYFORM.txt)。
+
+
 > **免责声明（先读这段）**
 > 本项目记录英语写作修改方法和评分观察。
 > 使用本项目提供的工具**可能违反你所在学校或平台的服务条款**，且可能留下提交次数、历史版本等记录。
 > 作者不对任何直接或间接后果负责。**请先确认自己允许这样做，再使用。**
 >
-> **非商业许可**：见 [LICENSE](LICENSE)（PolyForm Noncommercial 1.0.0）。
+> **非商业许可**：见 [LICENSE](LICENSE)（自定义非商业许可（含 No Claude 条款））。
 
 ## 这是什么
 
@@ -17,7 +20,7 @@
 ```text
 .
 ├── README.md              本文件
-├── LICENSE                PolyForm Noncommercial 1.0.0
+├── LICENSE                自定义非商业许可（含 No Claude 条款）
 ├── NOTICE                 Required Notice
 ├── docs/
 │   ├── methodology.md     评分机制、三个有效杠杆、内容相关的真相、5 个坑
